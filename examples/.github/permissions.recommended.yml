@@ -1,0 +1,9 @@
+workflows:
+  ci.yml:
+    permissions:
+      contents: write
+  deploy.yml:
+    permissions:
+      contents: read
+      packages: write
+      id-token: write

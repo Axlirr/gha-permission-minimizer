@@ -1,0 +1,13 @@
+name: Deploy
+on:
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::123456789012:role/gha
+          aws-region: us-east-1
+      - run: docker login ghcr.io && docker push ghcr.io/acme/app:latest

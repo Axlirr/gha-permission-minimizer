@@ -1,0 +1,24 @@
+{
+  "name": "gha-permission-minimizer",
+  "version": "0.1.0",
+  "description": "Audit and tighten GitHub Actions GITHUB_TOKEN permissions with actionable least-privilege recommendations.",
+  "type": "module",
+  "bin": {
+    "gha-permission-minimizer": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "check": "node src/cli.js --repo . --format text"
+  },
+  "keywords": [
+    "github-actions",
+    "security",
+    "permissions",
+    "least-privilege",
+    "ci"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}
